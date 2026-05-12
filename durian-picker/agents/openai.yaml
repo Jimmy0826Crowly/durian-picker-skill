@@ -1,0 +1,4 @@
+interface:
+  display_name: "Durian Picker"
+  short_description: "Durian photo judging, variety matching, and buying-risk score"
+  default_prompt: "Use $durian-picker to judge whether this durian is worth buying from photos, price, variety, and seller notes."
